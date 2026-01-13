@@ -1,0 +1,89 @@
+{
+  "CFG": {
+    "N_SEQS": 200,
+    "SPLIT": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "T_MAX": 120.0,
+    "FS_STORE": 100.0,
+    "DT_SIM_SAFETY": 0.25,
+    "DR_SIM": 5e-05,
+    "SHEATH_THIN_SCALE_RANGE": [
+      0.9,
+      1.1
+    ],
+    "SHEATH_THICK_SCALE_RANGE": [
+      2.0,
+      3.0
+    ],
+    "K_SCALE_RANGE": [
+      1.0,
+      1.0
+    ],
+    "RHO_SCALE_RANGE": [
+      1.0,
+      1.0
+    ],
+    "C_SCALE_RANGE": [
+      1.0,
+      1.0
+    ],
+    "T_ENV_RANGE": [
+      25.0,
+      250.0
+    ],
+    "T0": 25.0,
+    "H_RANGE": [
+      3000.0,
+      6000.0
+    ],
+    "P_H_CORR_TENV": 0.5,
+    "H_CORR_BETA_RANGE": [
+      0.1,
+      0.5
+    ],
+    "NOISE_LEVELS": {
+      "ideal": {
+        "p": 0.1,
+        "sigma": 0.0,
+        "bias": 0.0,
+        "drift": 0.0,
+        "jitter_s": 0.0
+      },
+      "mid": {
+        "p": 0.7,
+        "sigma": 0.05,
+        "bias": 0.05,
+        "drift": 0.02,
+        "jitter_s": 0.01
+      },
+      "strong": {
+        "p": 0.2,
+        "sigma": 0.15,
+        "bias": 0.2,
+        "drift": 0.08,
+        "jitter_s": 0.03
+      }
+    },
+    "OUT_DIR": "dataset_dual_tc_pde",
+    "SEED": 42,
+    "PLOT_N_EXAMPLES": 3
+  },
+  "BASE": {
+    "rho1": 7980.0,
+    "rho2": 8340.0,
+    "rho3": 2674.0,
+    "c1": 502.0,
+    "c2": 444.0,
+    "c3": 874.456,
+    "r1": 0.003,
+    "r2": 0.0021,
+    "r3": 0.0012,
+    "r4": 0.0005,
+    "lambda1": 16.2,
+    "lambda2": 12.694,
+    "lambda3": 36.0
+  }
+}
